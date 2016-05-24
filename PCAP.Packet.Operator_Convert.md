@@ -12,4 +12,4 @@ A Ptr to a read-only buffer, [SnapLength](https://github.com/charonn0/RB-PCAP/wi
 This buffer is allocated by the library and should not be modified or freed.
 
 ##See also
-* [Packet.ToString](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet.ToString)
+* [Packet.StringValue](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet.StringValue)
