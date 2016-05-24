@@ -8,8 +8,8 @@
 |Name|Type|Comment|
 |----|----|-------|
 |CaptureFile|FolderItem|The PCAP file to open|
-|SnapLen|Integer|The maximum number of bytes per packet to read|
-|Flags|Integer|The PCAP flags to open the capture with|
+|SnapLen|Integer|Optional. If specified, the maximum number of bytes per packet to read|
+|Flags|Integer|Optional. If specified, the PCAP flags to open the capture with|
 
 ##Return value
 A reference to a [Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture) object, or Nil on error.
