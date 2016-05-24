@@ -1,4 +1,4 @@
-# [PCAP](https://github.com/charonn0/RB-PCAP/wiki/libcURL).PCAPException
+# [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).PCAPException
 
 ##Class Declaration
 ```vbnet

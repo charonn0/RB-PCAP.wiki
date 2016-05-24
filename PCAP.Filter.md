@@ -1,4 +1,4 @@
-# [PCAP](https://github.com/charonn0/RB-PCAP/wiki/libcURL).Filter
+# [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).Filter
 
 ##Class Declaration
 ```vbnet

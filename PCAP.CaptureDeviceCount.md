@@ -1,4 +1,4 @@
-# [PCAP](https://github.com/charonn0/RB-PCAP/wiki/libcURL).CaptureDeviceCount
+# [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).CaptureDeviceCount
 
 ##Method signature
 ```vbnet

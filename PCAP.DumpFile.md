@@ -1,4 +1,4 @@
-# [PCAP](https://github.com/charonn0/RB-PCAP/wiki/libcURL).DumpFile
+# [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).DumpFile
 
 ##Class Declaration
 ```vbnet

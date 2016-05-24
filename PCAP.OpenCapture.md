@@ -1,4 +1,4 @@
-# [PCAP](https://github.com/charonn0/RB-PCAP/wiki/libcURL).OpenCapture
+# [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).OpenCapture
 
 ##Method signature
 ```vbnet
