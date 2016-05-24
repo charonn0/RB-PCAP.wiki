@@ -9,9 +9,9 @@
 |Name|Type|Comment|
 |----|----|-------|
 |CaptureDevice|Adaptor|The network device to capture on|
-|SnapLen|Integer|The maximum number of bytes per packet to capture|
-|Timeout|Integer|The maximum number of milliseconds to wait for a packet to arrive.|
-|Flags|Integer|The PCAP flags to open the capture with|
+|SnapLen|Integer|Optional. If specified, the maximum number of bytes per packet to capture|
+|Timeout|Integer|Optional. If specified, the maximum number of milliseconds to wait for a packet to arrive.|
+|Flags|Integer|Optional. If specified, the PCAP flags to open the capture with|
 
 ##Return value
 A reference to a [Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture) object, or Nil on error.
