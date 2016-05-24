@@ -1,0 +1,15 @@
+# [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture).Operator_Convert
+
+##Method signature
+```vbnet
+ Function Operator_Convert() As Ptr
+```
+
+##Return value
+A Ptr to a read-only buffer, [SnapLength](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet.SnapLength) bytes long, containing raw packet data.
+
+##Remarks
+This buffer is allocated by the library and should not be modified or freed.
+
+##See also
+* [Packet.ToString](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet.ToString)
