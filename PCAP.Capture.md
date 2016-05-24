@@ -13,8 +13,10 @@ This class represents a packet capture, which may be read from a [network adapto
 * [Constructor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Constructor)
 * [CurrentFilter](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.CurrentFilter)
 * [EOF](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.EOF)
+* [Epoch](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Epoch)
 * [Handle](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Handle)
 * [ReadNext](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.ReadNext)
+* [Source](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Source)
 
 ##Properties
 * [DataLink](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.DataLink)
