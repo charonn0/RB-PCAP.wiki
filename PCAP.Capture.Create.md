@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |CaptureDevice|[Adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor)|The network device to capture on|
-|SnapLen|Integer|Optional. If specified, the maximum number of bytes per packet to capture|
+|SnapLength|Integer|Optional. If specified, the maximum number of bytes per packet to capture|
 |Timeout|Integer|Optional. If specified, the maximum number of milliseconds to wait for a packet to arrive.|
 |Flags|Integer|Optional. If specified, the PCAP flags to open the capture with|
 
