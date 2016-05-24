@@ -17,4 +17,4 @@
 A reference to a [Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture) object, or Nil on error.
 
 ##Remarks
-This method opens a network adaptor for capturing.
+This method opens a network adaptor for capturing. For GUI applications that need to remain responsive, pass a lower value as the timeout parameter. 50MS is a good balance between GUI responsiveness and CPU load.
