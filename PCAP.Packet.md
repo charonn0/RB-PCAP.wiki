@@ -15,3 +15,4 @@ This class represents a single network packet.
 * [Operator_Convert](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet.Operator_Convert)
 * [SnapLength](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet.SnapLength)
 * [StringValue](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet.StringValue)
+* [TimeStamp](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet.TimeStamp)
