@@ -12,4 +12,4 @@
 
 
 ##Remarks
-Returns a compiled filter program for the [high level filtering expression](https://www.winpcap.org/docs/docs_40_2/html/group__language.html) given as the first parameter. If the program did not compile successfully then this method returns `Nil`. Check Filter.LastCompileError if this method returns `Nil`.
+Returns a compiled filter program for the [high level filtering expression](https://www.winpcap.org/docs/docs_40_2/html/group__language.html) given as the first parameter. If the program did not compile successfully then this method returns `Nil`. Check [Filter.LastCompileError](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.LastCompileError) if this method returns `Nil`.
