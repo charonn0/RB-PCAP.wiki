@@ -6,7 +6,7 @@
 ```
 
 ##Remarks
-This class represents a compiled filter program generated from a [high level filtering expression](https://www.winpcap.org/docs/docs_40_2/html/group__language.html). It is used to filter a Capture.
+This class represents a compiled filter program generated from a [high level filtering expression](https://www.winpcap.org/docs/docs_40_2/html/group__language.html). It is used to filter a [Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture).
 
 ##Methods
 * [Constructor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Constructor)
