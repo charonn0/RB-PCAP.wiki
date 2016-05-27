@@ -1,5 +1,5 @@
 # RB-PCAP
-Experimental wpcap bindings for Realbasic
+Experimental [WinPcap](https://www.winpcap.org/) bindings for Realbasic Win32 applications. *nix support using libpcap is possible, but not yet implemented.
 
 ##Example
 This example captures 64KB of filtered packets from a local network adaptor and saves them to a standard PCAP file on the user's desktop.
