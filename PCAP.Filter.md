@@ -16,5 +16,5 @@ This class represents a compiled filter program generated from a [high level fil
 
 ##Shared methods
 * [Compile](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Compile)
-* [LastCompilerError](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.LastCompilerError)
+* [LastCompileError](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.LastCompilerError)
 * [Validate](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Validate)
