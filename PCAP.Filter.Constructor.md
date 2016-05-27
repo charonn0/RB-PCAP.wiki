@@ -9,7 +9,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Expression|String|A BPF filter expression|
-|ActiveCapture|Capture|An instance of Capture, representing either a live device or a dump file|
+|ActiveCapture|[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture)|An instance of Capture, representing either a live device or a dump file|
 |Optimize|Boolean|If `True` the compiled filter program will be optimized|
 
 ##Remarks
