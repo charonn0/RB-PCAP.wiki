@@ -8,7 +8,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Expression|String|A BPF filter expression|
-|ActiveCapture|Capture|An instance of Capture, representing either a live device or a dump file|
+|ActiveCapture|[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture)|An instance of Capture, representing either a live device or a dump file|
 |Program|MemoryBlock|A 8-byte block of memory to hold the compiled program reference|
 |Optimize|Integer|If `1` the compiled filter program will be optimized|
 |Netmask|UInt32|Optional. If specified, the netmask to apply filtering to|
