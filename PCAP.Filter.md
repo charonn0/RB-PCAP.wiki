@@ -9,7 +9,6 @@
 This class represents a compiled filter program generated from a [high level filtering expression](https://www.winpcap.org/docs/docs_40_2/html/group__language.html). It is used to filter a [Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture).
 
 ##Methods
-* [Constructor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Constructor)
 * [Expression](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Expression)
 * [Handle](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Handle)
 * [Operator_Convert](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Operator_Convert)
