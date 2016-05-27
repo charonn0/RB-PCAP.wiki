@@ -5,4 +5,4 @@
  Dim PacketCount As Integer
 ```
 ##Remarks
-The number of packets that were received during the capture.
+The number of packets that were seen by the adaptor during the capture. This may be less than the number of packets captured depending on the current filter and other factors.
