@@ -1,4 +1,4 @@
-# [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor).Constructor
+# [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[PacketFilter](https://github.com/charonn0/RB-PCAP/wiki/PCAP.PacketFilter).Constructor
 
 ##Method signature
 ```vbnet
