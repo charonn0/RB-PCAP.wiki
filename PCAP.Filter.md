@@ -11,7 +11,6 @@ This class represents a compiled filter program generated from a [high level fil
 ##Methods
 * [Expression](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Expression)
 * [Handle](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Handle)
-* [Operator_Convert](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Operator_Convert)
 
 ##Shared methods
 * [Compile](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Compile)
