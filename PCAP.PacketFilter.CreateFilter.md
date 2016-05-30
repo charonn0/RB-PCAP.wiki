@@ -4,5 +4,10 @@
 ```vbnet
  Function CreateFilter(Expression As String) As PCAP.Filter
 ```
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|Expression|String|A BPF filter expression|
+
 ##Remarks
-Returns an instance of [Filter](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter) that can be used with the current Capture source. 
+Constructs a compiled filter program generated from the [high level filtering expression](https://www.winpcap.org/docs/docs_40_2/html/group__language.html) given as the parameter.
