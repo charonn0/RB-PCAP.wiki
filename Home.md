@@ -11,17 +11,17 @@ This example [captures](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture) 6
   
   Dim expression As String = "host example.net and port 80 and tcp"
   Dim filter As PCAP.Filter = PCAP.Filter.Compile(expression, capture) ' create filter
-   If filter <> Nil Then
+  If filter = Nil Then
+   ' invalid expression
+    MsgBox(PCAP.Filter.LastCompileError)
+  Else  
     capture.CurrentFilter = filter ' assign the filter to the capture
-    
-    ' begin reading packets from the capture buffer
+   
+   ' begin reading packets from the capture buffer
     Do Until capture.EOF Or dumpfile.Position > 1024 * 64
-      Dim p As PCAP.Packet = capture.ReadNext() 'waits for next packet or timeout
+      Dim p As PCAP.Packet = capture.ReadNext() 'wait for next packet or timeout
       If p <> Nil Then dumpfile.WritePacket(p)
     Loop
-    
-  Else ' invalid expression
-    MsgBox(PCAP.Filter.LastCompileError)
   End If
   
   dumpfile.Close
