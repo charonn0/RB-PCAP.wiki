@@ -21,7 +21,7 @@ This class represents a local network adaptor.
 
 ##Shared Methods
 * [GetAdaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor.GetAdaptor)
-* [GetAdaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor.GetAdaptorCount)
+* [GetAdaptorCount](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor.GetAdaptorCount)
 
 ##See also
 * [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[GetCaptureDevice](https://github.com/charonn0/RB-PCAP/wiki/PCAP.GetCaptureDevice)
