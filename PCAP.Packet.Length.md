@@ -6,7 +6,7 @@
 ```
 
 ##Return value
-The length of the original packet which may be greater-than or equal-to the [length of the captured data](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet.SnapLength).
+The length of the original packet, which may be greater-than or equal-to the [length of the captured data](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet.SnapLength).
 
 ##See also
 * [Packet.SnapLength](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet.SnapLength)
