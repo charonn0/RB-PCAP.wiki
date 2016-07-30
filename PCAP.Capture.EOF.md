@@ -6,4 +6,4 @@
 ```
 
 ##Return value
-Returns `True` if there are no more packets available from the capture. Live captures always return `False`.
+Returns `True` if there are no more packets available from the capture file. Live captures always return `False`.
