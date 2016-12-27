@@ -5,4 +5,4 @@
  Dim DropCount As Integer
 ```
 ##Remarks
-The number of packets that were dropped during the capture.
+The number of packets that were dropped by the kernel-mode capture driver during the capture. Dropped packets usually indicate that the kernel buffer is full. 
