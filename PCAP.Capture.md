@@ -19,9 +19,11 @@ This class represents a packet capture, which may be read from a [network adapto
 * [Source](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Source)
 
 ##Properties
+* [Blocking](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Blocking)
 * [DataLink](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.DataLink)
 * [DropCount](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.DropCount)
 * [IsLive](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.IsLive)
+* [MinMemoryToCopy](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.MinMemoryToCopy)
 * [PacketCount](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.PacketCount)
 
 ##Shared Methods
