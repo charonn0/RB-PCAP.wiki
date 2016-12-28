@@ -15,6 +15,7 @@ This class represents a packet capture, which may be read from a [network adapto
 * [EOF](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.EOF)
 * [Epoch](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Epoch)
 * [Handle](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Handle)
+* [LastError](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.LastError)
 * [ReadNext](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.ReadNext)
 * [Source](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Source)
 
