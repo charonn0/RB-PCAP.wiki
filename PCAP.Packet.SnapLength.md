@@ -2,7 +2,7 @@
 
 ##Property declaration
 ```vbnet
- Dim SnapLength As UInt32
+ Dim SnapLength As UInt32 ' read only
 ```
 
 ##Remarks
