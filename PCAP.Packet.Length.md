@@ -1,11 +1,11 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Packet](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet).Length
 
-##Method signature
+##Property declaration
 ```vbnet
- Function Length() As UInt32
+ Dim Length As UInt32
 ```
 
-##Return value
+##Remarks
 The length of the original packet, which may be greater-than or equal-to the [length of the captured data](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet.SnapLength).
 
 ##See also
