@@ -2,7 +2,7 @@
 
 ##Property declaration
 ```vbnet
- Dim Length As UInt32
+ Dim Length As UInt32 ' read only
 ```
 
 ##Remarks
