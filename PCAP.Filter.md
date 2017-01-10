@@ -10,6 +10,10 @@ This class represents a compiled filter program generated from a [high level fil
 
 A `Capture` instance may only use one filter program at a time. Changing the current filter affects all subsequently received packets, but does not affect packets already captured by the driver under the previous filter (if any).
 
+Each instance of `Filter` is compiled for a specific instance of `Capture`. If you assign a `Filter` compiled for one `Capture` to a different `Capture` then the [Expression](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Expression) is recompiled. Not all legal filtering expressions will be valid for all possible `Capture` instances, in which case a `PCACPException` will be raised with a (hopefully) useful error message explaining the incompatibility.
+
+You cannot [create an instance of `Filter`](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Compile) from an invalid or illegal filtering expression. As such, any non-Nil reference to an instance of this class is guaranteed to be a valid filter program for the [Source](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Source) `Capture` instance.
+
 ##Example
 This example creates a `Capture` that only receives TCP packets arriving on port 80:
 
