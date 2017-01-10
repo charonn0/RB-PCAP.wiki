@@ -31,6 +31,7 @@ This example creates a `Capture` that only receives TCP packets arriving on port
 * [Expression](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Expression)
 * [Handle](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Handle)
 * [IsOptimized](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.IsOptimized)
+* [Source](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Source)
 
 ##Shared methods
 * [Compile](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Compile)
