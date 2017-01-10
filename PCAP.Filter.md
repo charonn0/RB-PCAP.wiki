@@ -15,7 +15,7 @@ This example creates a `Capture` that only receives TCP packets arriving on port
 
 ```vbnet
   Dim cap As PCAP.Capture = PCAP.BeginCapture(PCAP.GetCaptureDevice(0))
-  Dim fp As PCAP.Filter = PCAP.Filter.Compile("tcp and port 80")
+  Dim fp As PCAP.Filter = PCAP.Filter.Compile("tcp and port 80", cap)
   If fp <> Nil Then
     cap.CurrentFilter = fp
   Else
