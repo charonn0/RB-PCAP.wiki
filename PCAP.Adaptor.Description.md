@@ -5,7 +5,7 @@
  Dim Description As String
 ```
 ##Remarks
-The description of the adaptor.
+The human-readable description of the adaptor, if available.
 
 ##See also
 * [Adaptor.Name](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor.Name)
