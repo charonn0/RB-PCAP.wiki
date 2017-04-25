@@ -1,14 +1,14 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).Capture
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class Capture
 ```
 
-##Remarks
+## Remarks
 This class represents a packet capture, which may be read from a [network adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor) or a [PCAP file](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile).
 
-##Methods
+## Methods
 * [Close](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Close)
 * [Constructor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Constructor)
 * [CurrentFilter](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.CurrentFilter)
@@ -19,7 +19,7 @@ This class represents a packet capture, which may be read from a [network adapto
 * [ReadNext](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.ReadNext)
 * [Source](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Source)
 
-##Properties
+## Properties
 * [Blocking](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Blocking)
 * [DataLink](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.DataLink)
 * [DropCount](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.DropCount)
@@ -27,7 +27,7 @@ This class represents a packet capture, which may be read from a [network adapto
 * [MinMemoryToCopy](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.MinMemoryToCopy)
 * [PacketCount](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.PacketCount)
 
-##Shared Methods
+## Shared Methods
 * [Create](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Create)
 * [CreateDead](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.CreateDead)
 * [Open](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Open)

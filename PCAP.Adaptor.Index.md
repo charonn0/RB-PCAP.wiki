@@ -1,8 +1,8 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor).Index
 
-##Property declaration
+## Property declaration
 ```vbnet
  Dim Index As Integer
 ```
-##Remarks
+## Remarks
 The device index of the adaptor.

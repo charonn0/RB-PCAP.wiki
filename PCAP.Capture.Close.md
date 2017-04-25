@@ -1,8 +1,8 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture).Close
 
-##Method signature
+## Method signature
 ```vbnet
  Sub Close()
 ```
-##Remarks
+## Remarks
 Closes the capture

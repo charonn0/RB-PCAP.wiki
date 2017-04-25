@@ -1,9 +1,9 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[DumpFile](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile).Close
 
-##Method signature
+## Method signature
 ```vbnet
  Sub Close()
 ```
 
-##Return value
+## Return value
 Closes the capture file. 

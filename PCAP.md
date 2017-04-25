@@ -1,15 +1,15 @@
 # PCAP
 
-##Module declaration
+## Module declaration
 ```vbnet
  Module PCAP
 ```
 
-##Remarks
+## Remarks
 
 Contains all methods, properties, classes, etc. relating to wpcap.
 
-## Classes
+##  Classes
 
 * [Adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor)
 * [Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture)
@@ -18,7 +18,7 @@ Contains all methods, properties, classes, etc. relating to wpcap.
 * [Packet](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet)
 * [PCAPException](https://github.com/charonn0/RB-PCAP/wiki/PCAP.PCAPException)
 
-## Methods
+##  Methods
 
 * [BeginCapture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.BeginCapture)
 * [CaptureDeviceCount](https://github.com/charonn0/RB-PCAP/wiki/PCAP.CaptureDeviceCount)

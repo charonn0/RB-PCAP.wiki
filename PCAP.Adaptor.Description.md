@@ -1,11 +1,11 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor).Description
 
-##Property declaration
+## Property declaration
 ```vbnet
  Dim Description As String
 ```
-##Remarks
+## Remarks
 The human-readable description of the adaptor, if available.
 
-##See also
+## See also
 * [Adaptor.Name](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor.Name)

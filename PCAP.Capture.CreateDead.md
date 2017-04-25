@@ -1,18 +1,18 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture).CreateDead
 
-##Method signature
+## Method signature
 ```vbnet
   Shared Function CreateDead(LinkType As PCAP.LinkType, SnapLength As Integer) As PCAP.Capture
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |LinkType|PCAP.LinkType|The type of datalink to initialize the capture with|
 |SnapLength|Integer|The maximum number of bytes per packet to capture|
 
-##Return value
+## Return value
 A reference to a [Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture) object, or Nil on error.
 
-##Remarks
+## Remarks
 This method constructs a Capture object without needing a reference to an Adaptor object.

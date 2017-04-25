@@ -1,11 +1,11 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture).Create
 
-##Method signature
+## Method signature
 ```vbnet
  Shared Function Create(CaptureDevice As PCAP.Adaptor, SnapLength As Integer, TimeOut As Integer, Flags As Integer, BufferSize As Integer = -1) As PCAP.Capture
 ```
 
-##Parameters
+## Parameters
 |Name|Type|Comment|
 |----|----|-------|
 |CaptureDevice|[Adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor)|The network device to capture on|
@@ -14,11 +14,11 @@
 |Flags|Integer|The PCAP flags to open the capture with|
 |BufferSize|Integer|Optional. If specified, the size of the kernel packet buffer in bytes. (defaults to 2MB)|
 
-##Return value
+## Return value
 A reference to a [Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture) object, or Nil on error.
 
-##Remarks
+## Remarks
 This method opens a network adaptor for capturing. For GUI applications that need to remain responsive, pass a lower value as the timeout parameter. 50MS is a good balance between GUI responsiveness and CPU load.
 
-##See also
+## See also
 * [PCAP.BeginCapture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.BeginCapture)

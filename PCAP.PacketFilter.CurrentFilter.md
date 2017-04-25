@@ -1,8 +1,8 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[PacketFilter](https://github.com/charonn0/RB-PCAP/wiki/PCAP.PacketFilter).CurrentFilter
 
-##Property declaration
+## Property declaration
 ```vbnet
  Dim CurrentFilter As PCAP.Filter
 ```
-##Remarks
+## Remarks
 Gets and sets the current filter program.

@@ -1,11 +1,11 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor).Name
 
-##Property declaration
+## Property declaration
 ```vbnet
  Dim Name As String
 ```
-##Remarks
+## Remarks
 The PCAP name of the adaptor (e.g. `rpcap://\Device\NPF_{46833A08-5B94-467F-A090-6EFEDCA1D4D1}`)
 
-##See also
+## See also
 * [Adaptor.Description](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor.Description)
