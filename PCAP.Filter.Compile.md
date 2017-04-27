@@ -6,14 +6,14 @@
  Protected Shared Function Compile(Expression As String, ActiveCapture As PCAP.Capture, Program As MemoryBlock, Optimize As Integer, Netmask As UInt32 = &hffffff) As Boolean
 ```
 ## Parameters
-## #`Compile(String, PCAP.Capture, Boolean)`
+### `Compile(String, PCAP.Capture, Boolean)`
 |Name|Type|Comment|
 |----|----|-------|
 |Expression|String|A BPF filter expression|
 |ActiveCapture|[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture)|An instance of Capture, representing either a live device or a dump file|
 |Optimize|Boolean|If `True` the compiled filter program will be optimized|
 
-## #`Compile(String, PCAP.Capture, MemoryBlock, Integer, UInt32)`
+### `Compile(String, PCAP.Capture, MemoryBlock, Integer, UInt32)`
 |Name|Type|Comment|
 |----|----|-------|
 |Expression|String|A BPF filter expression|
