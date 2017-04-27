@@ -7,11 +7,11 @@
 ```
 
 ## Parameters
-## #`SendPacket(Packet)`
+### `SendPacket(Packet)`
 |Name|Type|Comment|
 |----|----|-------|
 |RawPacket|[Packet](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet)|The packet to be sent|
-## #`SendPacket(Packet(), Boolean)`
+### `SendPacket(Packet(), Boolean)`
 |Name|Type|Comment|
 |----|----|-------|
 |RawPackets|[Packet](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet) array|The packets to be sent|
