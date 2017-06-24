@@ -1,5 +1,5 @@
 # Introduction
-[libpcap](http://www.tcpdump.org/)/[WinPcap](https://www.winpcap.org/) is the usermode interface to a kernel-mode network packet capture driver for Linux, OS X and Windows operating systems. 
+[libpcap](http://www.tcpdump.org/)/[WinPcap](https://www.winpcap.org/) is the user-mode interface to a kernel-mode network packet capture driver for Linux, OS X and Windows operating systems. 
 
 **RB-PCAP** is a libpcap/winpcap [binding](http://en.wikipedia.org/wiki/Language_binding) for Realbasic and Xojo ("classic" framework) projects. 
 
