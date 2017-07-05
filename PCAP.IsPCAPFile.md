@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|CaptureFile|FolderItem|A PCAP file|
+|CaptureFile|FolderItem|The file to be examined.|
 
 ## Return value
 Returns `True` if the file is probably a valid PCAP file.
