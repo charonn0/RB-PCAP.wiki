@@ -67,3 +67,5 @@ PCAP is not installed by default on most systems, and will need to be installed 
 * [libpcap download](http://www.tcpdump.org/#latest-releases)
 
 RB-PCAP will raise a PlatformNotSupportedException when used if all required DLLs/SOs/DyLibs are not available at runtime. 
+
+Additionally, on most Unix-like systems you must run the app with root privileges in order to capture packets from a local adaptor.
