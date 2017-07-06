@@ -3,6 +3,10 @@
 
 **RB-PCAP** is a libpcap/winpcap [binding](http://en.wikipedia.org/wiki/Language_binding) for Realbasic and Xojo ("classic" framework) projects. 
 
+![RB-PCAP demo on Windows](http://i.imgur.com/gNBFQxO.png)
+
+_This screen shot depicts the RB-PCAP demo running under Windows 7._
+
 ## Synopsis
 This project supplies several object classes for dealing with different aspects of the libpcap/WinPcap api.
 
