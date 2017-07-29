@@ -10,7 +10,7 @@ This class generates a standard PCAP file. Call [`WritePacket`](https://github.c
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile.Close)
-* [Constructor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile.Constructor)
+* [~~Constructor~~](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile.Constructor)
 * [Flush](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile.Flush)
 * [WritePacket](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile.WritePacket)
 
