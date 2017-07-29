@@ -16,3 +16,6 @@ This class generates a standard PCAP file. Call [`WritePacket`](https://github.c
 
 ## Properties
 * [Position](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile.Position)
+
+## Shared Methods
+* [Create](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile.Create)
