@@ -5,4 +5,4 @@
  Sub Close()
 ```
 ## Remarks
-Closes the capture
+Discontinues the capture and frees all associated resources.
