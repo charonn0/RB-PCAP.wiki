@@ -11,7 +11,7 @@
 |CaptureDevice|[Adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor)|A local network adaptor|
 |PromiscuousMode|Boolean|Optional. If specified, whether to capture in promiscuous mode (default is `False`)|
 |SnapLength|Integer|Optional. If specified, the maximum number of bytes to read of each packet (default is `MAX_SNAP_LENGTH`)|
-|Timeout|Integer|Optional. If specified, the maximum number of milliseconds to wait for each packet (default is `1000`)|
+|Timeout|Integer|Optional. If specified, the maximum number of milliseconds to wait for a packet to arrive (default is `1000`)|
 |BufferSize|Integer|Optional. If specified, the size of the kernel packet buffer in bytes (default is 2MB)|
 
 ## Return value
