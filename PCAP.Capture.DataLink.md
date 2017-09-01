@@ -6,3 +6,6 @@
 ```
 ## Remarks
 The type of link-layer connection used by the adaptor (ethernet, wifi, etc.)
+
+## See also
+* [PCAP.LinkType](https://github.com/charonn0/RB-PCAP/wiki/PCAP.LinkType)
