@@ -15,7 +15,7 @@ Each instance of `Filter` is compiled for a specific instance of `Capture`. If y
 You cannot [create an instance of `Filter`](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Compile) from an invalid or illegal filtering expression. As such, any non-Nil reference to an instance of this class is guaranteed to be a valid filter program for the [Source](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter.Source) `Capture` instance.
 
 ## Example
-This example creates a `Capture` that only receives TCP packets arriving on port 80:
+This example creates a `Capture` that only receives TCP packets on port 80:
 
 ```vbnet
   Dim cap As PCAP.Capture = PCAP.BeginCapture(PCAP.GetCaptureDevice(0))
