@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class Adaptor
+ Protected Class Adaptor
 ```
 
 ## Remarks

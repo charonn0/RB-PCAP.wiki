@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class Packet
+ Protected Class Packet
 ```
 
 ## Remarks

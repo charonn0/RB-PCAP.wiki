@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class PCAPException
+ Protected Class PCAPException
  Inherits RuntimeException
 ```
 

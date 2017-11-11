@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class DumpFile
+ Protected Class DumpFile
 ```
 
 ## Remarks

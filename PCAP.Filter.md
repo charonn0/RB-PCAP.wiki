@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class Filter
+ Protected Class Filter
 ```
 
 ## Remarks

@@ -2,7 +2,7 @@
 
 ## Class Declaration
 ```vbnet
- Public Class Capture
+ Protected Class Capture
 ```
 
 ## Remarks
