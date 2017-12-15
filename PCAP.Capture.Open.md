@@ -8,14 +8,14 @@
 |Name|Type|Comment|
 |----|----|-------|
 |CaptureFile|FolderItem|The PCAP file to open|
-|SnapLen|Integer|The maximum number of bytes per packet to read|
-|Flags|Integer|The PCAP flags to open the capture with|
+|SnapLen|Integer|The maximum number of bytes per packet to read (Windows only)|
+|Flags|Integer|The PCAP flags to open the capture with (Windows only)|
 
 ## Return value
 A reference to a [Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture) object, or Nil on error.
 
 ## Remarks
-This method opens a .pcap dump file for reading.
+This method opens a .pcap dump file for reading. The `SnapLen` and `Flags` parameters are only supported on Windows.
 
 ## See also
 * [PCAP.OpenCapture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.OpenCapture)
