@@ -24,6 +24,7 @@ This class represents a packet capture, which may be read from a [network adapto
 * [DataLink](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.DataLink)
 * [DropCount](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.DropCount)
 * [IsLive](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.IsLive)
+* [IsSwapped](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.IsSwapped)
 * [MinMemoryToCopy](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.MinMemoryToCopy)
 * [PacketCount](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.PacketCount)
 
