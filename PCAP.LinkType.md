@@ -1,6 +1,6 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).LinkType
 
-## Enum Declaration
+## Enumeration
 ```vbnet
 Protected Enum LinkType
   NULL=0
