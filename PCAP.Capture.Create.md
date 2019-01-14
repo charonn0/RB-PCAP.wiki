@@ -20,7 +20,7 @@ A reference to a [Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture
 ## Remarks
 This method opens a network adaptor for capturing. For GUI applications that need to remain responsive, pass a lower value as the timeout parameter. 50MS is a good balance between GUI responsiveness and CPU load.
 
-Packets begin accumulating in the kernel buffer immediately; use the [ReadNext](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.ReadNext) method to retrieve them.
+Packets begin accumulating in the kernel buffer immediately once this method returns successfully; use the [ReadNext](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.ReadNext) method to retrieve them.
 
 ## See also
 * [PCAP.BeginCapture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.BeginCapture)
