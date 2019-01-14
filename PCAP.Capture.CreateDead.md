@@ -8,7 +8,7 @@
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|LinkType|PCAP.LinkType|The type of datalink to initialize the capture with|
+|LinkType|[LinkType](https://github.com/charonn0/RB-PCAP/wiki/PCAP.LinkType)|The type of datalink to initialize the capture with|
 |SnapLength|Integer|The maximum number of bytes per packet to capture|
 
 ## Return value
