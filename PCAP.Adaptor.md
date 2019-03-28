@@ -18,6 +18,7 @@ This class represents a local network adaptor.
 * [Index As Integer](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor.Index)
 * [Loopback As Boolean](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor.Loopback)
 * [Name As String](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor.Name)
+* [Win32Name As String](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor.Win32Name)
 
 ## Shared Methods
 * [GetAdaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor.GetAdaptor)
