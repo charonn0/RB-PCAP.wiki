@@ -15,4 +15,4 @@
 A reference to a [Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture) object, or Nil on error.
 
 ## Remarks
-This method constructs a Capture object without needing a reference to an Adaptor object. The returned `Capture` object is initialized as if it were created from an `Adaptor` of the specified `LinkType`.
+This method constructs a `Capture` object without needing a reference to an `Adaptor` object. The returned `Capture` object is initialized as if it were created from an `Adaptor` of the specified `LinkType`.
