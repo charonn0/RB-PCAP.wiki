@@ -6,6 +6,7 @@
     * [DumpFile](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile)
     * [Filter](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter)
     * [Packet](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet)
+    * [**PacketFilter**](https://github.com/charonn0/RB-PCAP/wiki/PCAP.PacketFilter)
   - Methods
     * [BeginCapture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.BeginCapture)
     * [CaptureDeviceCount](https://github.com/charonn0/RB-PCAP/wiki/PCAP.CaptureDeviceCount)
