@@ -16,6 +16,7 @@ Contains all methods, properties, classes, etc. relating to wpcap.
 * [DumpFile](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile)
 * [Filter](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter)
 * [Packet](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet)
+* [PacketFilter](https://github.com/charonn0/RB-PCAP/wiki/PCAP.PacketFilter)
 * [PCAPException](https://github.com/charonn0/RB-PCAP/wiki/PCAP.PCAPException)
 
 ##  Methods
