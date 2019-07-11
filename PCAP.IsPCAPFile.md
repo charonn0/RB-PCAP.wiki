@@ -18,3 +18,4 @@ This is an extension method; call it on an instance of FolderItem. e.g. `MyFolde
 
 ## See also
 * [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[OpenCapture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.OpenCapture)
+* [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[IsNpcap](https://github.com/charonn0/RB-PCAP/wiki/PCAP.IsNpcap)
