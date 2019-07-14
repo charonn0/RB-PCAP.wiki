@@ -1,8 +1,8 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture).EOF
 
-## Method signature
+## Property declaration
 ```vbnet
- Function EOF() As Boolean
+ Dim EOF As Boolean
 ```
 
 ## Return value
