@@ -1,8 +1,8 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture).LastError
 
-## Method signature
+## Property declaration
 ```vbnet
- Function LastError() As String
+ Dim LastError As String
 ```
 
 ## Return value
