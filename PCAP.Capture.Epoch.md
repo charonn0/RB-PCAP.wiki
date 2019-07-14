@@ -1,8 +1,8 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture).Epoch
 
-## Method signature
+## Property declaration
 ```vbnet
- Function Epoch() As Double
+ Dim Epoch As Double
 ```
 
 ## Return value
