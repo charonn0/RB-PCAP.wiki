@@ -1,8 +1,8 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture).Source
 
-## Method signature
+## Property declaration
 ```vbnet
- Function Source() As PCAP.Adaptor
+ Dim Source As PCAP.Adaptor
 ```
 
 ## Return value
