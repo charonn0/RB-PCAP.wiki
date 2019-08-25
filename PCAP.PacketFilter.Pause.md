@@ -5,4 +5,4 @@
  Sub Pause()
 ```
 ## Remarks
-Suspends the worker thread, if running. Packets will continue to be captured by the driver.
+Suspends the worker thread, if running. Packets will continue to be captured by the driver, accumulating until the buffer is full.
