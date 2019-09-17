@@ -30,4 +30,4 @@ Protected Enum LinkType
 ```
 
 ## Remarks
-Used in the [Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture) class to identify the type of physical connection the Capture came from (e.g. Ethernet vs. wifi).
+Used in the [Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture) class to identify the type of physical connection the Capture came from (e.g. Ethernet, wifi, etc.).
