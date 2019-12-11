@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class is GUI-friendly threaded packet capture loop. Packets are retrieved on a worker thread, buffered in memory, and then passed to the `PacketArrived` event on the main event loop. Simply drop a `PacketFilter` onto a window in the IDE, set its `Source` property and then call the `Run()` method.
+This class is GUI-friendly threaded packet capture loop. Packets are retrieved on a worker thread, buffered in memory, and then passed to the `PacketArrived` event on the main event loop. Simply drop a `PacketFilter` onto a window in the IDE, set its `Source` property and then call the `Start()` method.
 
 ## Events
 * [EOF](https://github.com/charonn0/RB-PCAP/wiki/PCAP.PacketFilter.EOF)
