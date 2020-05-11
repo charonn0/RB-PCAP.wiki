@@ -6,3 +6,6 @@
 ```
 ## Remarks
 The worker thread's priority.
+
+## See also
+* [Thread.Priority](http://docs.xojo.com/Thread.Priority) in the Xojo documentation.
