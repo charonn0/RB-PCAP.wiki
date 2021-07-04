@@ -23,7 +23,7 @@ This example creates a `Capture` that only receives TCP packets on port 80:
   If fp <> Nil Then
     cap.CurrentFilter = fp
   Else
-    Call MsgBox(fp.LastCompileError, 16, "Filter compile error")
+    Call MsgBox(PCAP.Filter.LastCompileError, 16, "Filter compile error")
   End If
 ```
 
