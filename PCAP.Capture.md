@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-This class represents a packet capture, which may be read from a [network adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor) or a [PCAP file](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile).
+This class represents a packet capture operation, which may be read from a [network adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor) or a [PCAP file](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile).
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture.Close)
