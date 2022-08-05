@@ -17,4 +17,4 @@ A reference to an [Adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Captur
 This method is similar to System.GetNetworkInterface, however the indices are incompatible.
 
 ## See also
-* [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[GetCaptureDevice](https://github.com/charonn0/RB-PCAP/wiki/PCAP.GetCaptureDevice)
+* [PCAP.GetCaptureDevice](https://github.com/charonn0/RB-PCAP/wiki/PCAP.GetCaptureDevice)
