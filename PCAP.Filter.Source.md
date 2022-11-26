@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Filter](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter).Source
 
 ## Method signature
-```vbnet
+```realbasic
  Function Source() As PCAP.Capture
 ```
 ## Remarks

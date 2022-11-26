@@ -1,7 +1,7 @@
 # PCAP
 
 ## Module declaration
-```vbnet
+```realbasic
  Module PCAP
 ```
 

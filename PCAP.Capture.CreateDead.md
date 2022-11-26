@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture).CreateDead
 
 ## Method signature
-```vbnet
+```realbasic
   Shared Function CreateDead(LinkType As PCAP.LinkType, SnapLength As Integer) As PCAP.Capture
 ```
 

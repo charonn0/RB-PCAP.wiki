@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture).IsLive
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim IsLive As Boolean
 ```
 ## Remarks

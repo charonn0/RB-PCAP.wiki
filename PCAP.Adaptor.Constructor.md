@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor).Constructor
 
 ## Method signature
-```vbnet
+```realbasic
  Sub Constructor(iface As pcap_if, IfaceIndex As Integer)
 ```
 

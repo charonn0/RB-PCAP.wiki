@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).CaptureDeviceCount
 
 ## Method signature
-```vbnet
+```realbasic
  Protected Function CaptureDeviceCount() As Integer
 ```
 ## Return value

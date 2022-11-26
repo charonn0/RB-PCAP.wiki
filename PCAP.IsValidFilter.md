@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).IsValidFilter
 
 ## Method signature
-```vbnet
+```realbasic
  Protected Function IsValidFilter(Expression As String, Optional ActiveCapture As PCAP.Capture) As Boolean
 ```
 

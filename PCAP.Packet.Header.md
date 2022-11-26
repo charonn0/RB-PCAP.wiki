@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Packet](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet).Header
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim Header As pcap_pkthdr ' read only
 ```
 

@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).IsNpcap
 
 ## Method signature
-```vbnet
+```realbasic
  Protected Function IsNpcap() As Boolean
 ```
 ## Return value

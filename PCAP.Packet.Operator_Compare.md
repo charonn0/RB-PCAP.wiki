@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Packet](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet).Operator_Compare
 
 ## Method signature
-```vbnet
+```realbasic
 Function Operator_Compare(FilterProgram As PCAP.Filter) As Integer
 ```
 

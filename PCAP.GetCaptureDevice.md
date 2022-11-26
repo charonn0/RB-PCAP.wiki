@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).GetCaptureDevice
 
 ## Method signature
-```vbnet
+```realbasic
  Protected Function GetCaptureDevice(Index As Integer) As PCAP.Adaptor
 ```
 

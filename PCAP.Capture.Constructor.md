@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture).Constructor
 
 ## Method signature
-```vbnet
+```realbasic
  Protected Sub Constructor(pcap_t As Ptr, Device As PCAP.Adaptor)
 ```
 

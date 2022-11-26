@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[DumpFile](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile).Position
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim Position As Integer
 ```
 ## Remarks

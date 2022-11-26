@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).Filter
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class Filter
 ```
 
@@ -17,7 +17,7 @@ You cannot [create an instance of `Filter`](https://github.com/charonn0/RB-PCAP/
 ## Example
 This example creates a `Capture` that only receives TCP packets on port 80:
 
-```vbnet
+```realbasic
   Dim cap As PCAP.Capture = PCAP.BeginCapture(PCAP.GetCaptureDevice(0))
   Dim fp As PCAP.Filter = PCAP.Filter.Compile("tcp and port 80", cap)
   If fp <> Nil Then

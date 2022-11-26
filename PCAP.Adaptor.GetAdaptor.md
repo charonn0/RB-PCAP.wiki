@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor).GetAdaptor
 
 ## Method signature
-```vbnet
+```realbasic
  Shared Function GetAdaptor(Index As Integer) As PCAP.Adaptor
 ```
 

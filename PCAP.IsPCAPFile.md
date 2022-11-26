@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).IsPCAPFile
 
 ## Method signature
-```vbnet
+```realbasic
  Function IsPCAPFile(Extends CaptureFile As FolderItem) As Boolean
 ```
 

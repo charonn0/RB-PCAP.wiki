@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture).DropCount
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim DropCount As Integer
 ```
 ## Remarks

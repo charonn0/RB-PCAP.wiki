@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor).SendPacket
 
 ## Method signatures
-```vbnet
+```realbasic
  Function SendPacket(RawPacket As PCAP.Packet) As Boolean
  Function SendPacket(RawPackets() As PCAP.Packet, Synchronize As Boolean = False) As Boolean
 ```

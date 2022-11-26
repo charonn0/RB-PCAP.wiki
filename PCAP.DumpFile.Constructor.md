@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[DumpFile](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile).Constructor([Deprecated](https://github.com/charonn0/RB-PCAP/wiki/PCAP.DumpFile.Create))
 
 ## Method signature
-```vbnet
+```realbasic
  Sub Constructor(ActiveCapture As PCAP.Capture, DumpTo As FolderItem)
 ```
 

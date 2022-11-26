@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Adaptor](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor).Name
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim Name As String
 ```
 ## Remarks

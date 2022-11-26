@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Packet](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet).Constructor
 
 ## Method signature
-```vbnet
+```realbasic
  Sub Constructor(pHeader As Ptr, RawPacket As MemoryBlock)
 ```
 

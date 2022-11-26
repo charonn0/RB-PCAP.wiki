@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Packet](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet).TimeStamp
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim TimeStamp As Double ' read-only
 ```
 

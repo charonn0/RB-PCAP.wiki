@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Packet](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet).Operator_Convert
 
 ## Method signature
-```vbnet
+```realbasic
  Function Operator_Convert() As Ptr
 ```
 

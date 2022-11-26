@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[PacketFilter](https://github.com/charonn0/RB-PCAP/wiki/PCAP.PacketFilter).EOF
 
 ## Event signature
-```vbnet
+```realbasic
  Event Sub EOF()
 ```
 ## Remarks

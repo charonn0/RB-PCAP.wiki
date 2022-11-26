@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[PacketFilter](https://github.com/charonn0/RB-PCAP/wiki/PCAP.PacketFilter).CreateFilter
 
 ## Method signature
-```vbnet
+```realbasic
  Function CreateFilter(Expression As String) As PCAP.Filter
 ```
 ## Parameters

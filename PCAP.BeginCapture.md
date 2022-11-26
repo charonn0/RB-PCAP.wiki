@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).BeginCapture
 
 ## Method signature
-```vbnet
+```realbasic
  Protected Function BeginCapture(CaptureDevice As PCAP.Adaptor, PromiscuousMode As Boolean = False, SnapLength As Integer = 65536, TimeOut As Integer = 1000, BufferSize As Integer = -1) As PCAP.Capture
 ```
 

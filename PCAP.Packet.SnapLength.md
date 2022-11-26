@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Packet](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet).SnapLength
 
 ## Property declaration
-```vbnet
+```realbasic
  Dim SnapLength As UInt32 ' read only
 ```
 

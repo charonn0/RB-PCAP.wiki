@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Packet](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Packet).StringValue
 
 ## Method signature
-```vbnet
+```realbasic
  Function StringValue(Offset As Integer = 0, Length As Integer = -1) As String
 ```
 

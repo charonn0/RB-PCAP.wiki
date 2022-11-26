@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).IsAvailable
 
 ## Method Signature
-```vbnet
+```realbasic
  Protected Function IsAvailable() As Boolean
 ```
 

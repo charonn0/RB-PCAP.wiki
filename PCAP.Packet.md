@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).Packet
 
 ## Class Declaration
-```vbnet
+```realbasic
  Protected Class Packet
 ```
 

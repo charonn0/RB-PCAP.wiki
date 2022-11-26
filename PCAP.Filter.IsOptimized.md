@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Filter](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Filter).IsOptimized
 
 ## Method signature
-```vbnet
+```realbasic
  Function IsOptimized() As Boolean
 ```
 ## Remarks

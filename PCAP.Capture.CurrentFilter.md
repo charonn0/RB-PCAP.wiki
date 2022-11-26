@@ -1,7 +1,7 @@
 # [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[Capture](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Capture).CurrentFilter
 
 ## Method signatures
-```vbnet
+```realbasic
  Function CurrentFilter() As PCAP.Filter
  Sub CurrentFilter(Assigns NewFilterProgram As PCAP.Filter)
 ```
