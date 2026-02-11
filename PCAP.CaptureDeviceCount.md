@@ -8,4 +8,4 @@
 The number of local network adaptors which can be opened for packet capture.
 
 ## See also
-* [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[GetCaptureDevice](https://github.com/charonn0/RB-PCAP/wiki/PCAP.GetCaptureDevice)
+* [PCAP.GetCaptureDevice](https://github.com/charonn0/RB-PCAP/wiki/PCAP.GetCaptureDevice)
