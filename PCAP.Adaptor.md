@@ -25,4 +25,4 @@ This class represents a local network adaptor.
 * [GetAdaptorCount](https://github.com/charonn0/RB-PCAP/wiki/PCAP.Adaptor.GetAdaptorCount)
 
 ## See also
-* [PCAP](https://github.com/charonn0/RB-PCAP/wiki/PCAP).[GetCaptureDevice](https://github.com/charonn0/RB-PCAP/wiki/PCAP.GetCaptureDevice)
+* [PCAP.GetCaptureDevice](https://github.com/charonn0/RB-PCAP/wiki/PCAP.GetCaptureDevice)
